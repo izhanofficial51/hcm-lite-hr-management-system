@@ -52,3 +52,5 @@ HCM_Lite_Hackathon_Project/
 ├── README.md
 └── .gitignore
 ```
+#DEPLOYED LINK
+-STREAMLIT: https://hcm-lite-hr-management-system.streamlit.app/
